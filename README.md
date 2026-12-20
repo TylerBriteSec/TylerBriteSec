@@ -26,6 +26,7 @@ I use Ubuntu Linux, VirtualBox and Wireshark to investigate real network traffic
 | [DNS Resolution](https://github.com/TylerBriteSec/SOC-Home-Lab/blob/main/Lab-001-DNS-Investigation.md) | Captured DNS queries and responses and verified successful domain-to-IP resolution. |
 | [TCP Three-Way Handshake](https://github.com/TylerBriteSec/SOC-Home-Lab/blob/main/Lab-002-TCP-Three-Way-Handshake%20Investigation.md) | Identified SYN, SYN-ACK and ACK packets to confirm TCP connection establishment; observed the transition to TLS/HTTPS. |
 | [TCP Flags & Stream Analysis](https://github.com/TylerBriteSec/SOC-Home-Lab/blob/main/TCP-Flags-and-Stream-Analysis.md) | Applied display filters, inspected source and destination IPs and ports, examined SYN, ACK, FIN/ACK and RST flags, and used Follow TCP Stream to inspect application traffic. |
+| [TLS Handshake Investigation](https://github.com/TylerBriteSec/SOC-Home-Lab/blob/main/Lab-004-TLS-Handshake-Investigation.md) | Documented Client Hello, Server Hello and encrypted application data from the existing HTTPS packet capture. |
 
 ## Additional Hands-On Practice
 
